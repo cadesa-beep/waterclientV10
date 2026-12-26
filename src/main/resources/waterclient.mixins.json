@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "dev.waterclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftAccessor",
+    "StringDecomposerMixin",
+    "EntityCullMixin",
+    "ParticleMixin",
+    "ChatMixin",
+    "TabAccessor",
+    "FrameMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
